@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.bb.morsetx.app-mergeDebugResources-30:/layout/activity_main.xml",
+        "source": "com.bb.morsetx.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.bb.morsetx.app-mergeDebugResources-30:/layout/item_morse.xml",
+        "source": "com.bb.morsetx.app-main-33:/layout/item_morse.xml"
+    }
+]

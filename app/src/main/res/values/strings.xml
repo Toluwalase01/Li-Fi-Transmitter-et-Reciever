@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MorseTX</string>
+    <string name="tab_letters">A–Z</string>
+    <string name="tab_numbers">0–9</string>
+    <string name="tab_timing">Timing</string>
+</resources>

@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.bb.morsetx.app-merged_res-31:/drawable_torch_on_bg.xml.flat",
+        "source": "com.bb.morsetx.app-main-33:/drawable/torch_on_bg.xml"
+    },
+    {
+        "merged": "com.bb.morsetx.app-merged_res-31:/drawable_ic_flash.xml.flat",
+        "source": "com.bb.morsetx.app-main-33:/drawable/ic_flash.xml"
+    },
+    {
+        "merged": "com.bb.morsetx.app-merged_res-31:/drawable_input_bg.xml.flat",
+        "source": "com.bb.morsetx.app-main-33:/drawable/input_bg.xml"
+    },
+    {
+        "merged": "com.bb.morsetx.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.bb.morsetx.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.bb.morsetx.app-merged_res-31:/layout_item_morse.xml.flat",
+        "source": "com.bb.morsetx.app-main-33:/layout/item_morse.xml"
+    },
+    {
+        "merged": "com.bb.morsetx.app-merged_res-31:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.bb.morsetx.app-main-33:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.bb.morsetx.app-merged_res-31:/drawable_badge_bg.xml.flat",
+        "source": "com.bb.morsetx.app-main-33:/drawable/badge_bg.xml"
+    },
+    {
+        "merged": "com.bb.morsetx.app-merged_res-31:/drawable_status_dot.xml.flat",
+        "source": "com.bb.morsetx.app-main-33:/drawable/status_dot.xml"
+    },
+    {
+        "merged": "com.bb.morsetx.app-merged_res-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.bb.morsetx.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.bb.morsetx.app-merged_res-31:/drawable_card_bg.xml.flat",
+        "source": "com.bb.morsetx.app-main-33:/drawable/card_bg.xml"
+    },
+    {
+        "merged": "com.bb.morsetx.app-merged_res-31:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.bb.morsetx.app-main-33:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    }
+]
